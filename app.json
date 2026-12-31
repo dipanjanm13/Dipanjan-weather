@@ -3,6 +3,7 @@
     "name": "Weather",
     "slug": "weather-mobile",
     "version": "1.0.0",
+      "owner": "dipanjan09s-team",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
