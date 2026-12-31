@@ -3,7 +3,7 @@
     "name": "Weather",
     "slug": "weather-mobile",
     "version": "1.0.0",
-      "owner": "dipanjan09s-team",
+    "owner": "dipanjan09s-team",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -33,6 +33,11 @@
     "web": {
       "favicon": "./assets/icon.png",
       "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e4fd2ef9-eb97-43fc-8168-96c9b9d1d1f2"
+      }
     }
   }
 }
